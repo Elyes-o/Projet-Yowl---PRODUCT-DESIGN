@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajouter – Recettes</title>
+<link rel="stylesheet" href="foodies.css">
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</head>
+    <body>
+        <div class="app">
+            <header><ion-icon name="add-circle-outline"></ion-icon> Nouvelle recette</header>
+        <main>
+            <input id="title" placeholder="Titre de la recette" />
+            <textarea id="desc" placeholder="Description"></textarea>
+            <input id="time" placeholder="Temps (ex: 20 min)" />
+            <input type="file" id="image" accept="image/*">
+            <img id="preview">
+            <button onclick="ajouterRecette()">Publier</button>
+        </main>
+                <p class="hint">Version Maquette</p>
+            <nav class="bottom-nav">
+            <a href="home.html">
+                <ion-icon name="home-outline"></ion-icon>
+            </a>
+            <a href="search.html">
+                <ion-icon name="search-outline"></ion-icon>
+            </a>
+            <a href="add.html" class="add-btn">
+                <ion-icon name="add-circle"></ion-icon>
+            </a>
+            <a href="compte.html">
+                <ion-icon name="person-outline"></ion-icon>
+            </a>
+        </nav>
+
+        </div>
+    <script src="foodies.js"></script>
+    </body>
+
+</html>
